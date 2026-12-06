@@ -140,7 +140,7 @@ A practical computer assembly activity involving the inspection of computer hard
 </p>
 
 <p align="center">
-  <img src="images/computer-assembly-3.jpg" width="100%" alt="Close-up view of the motherboard and internal computer components"/>
+  <img src="WhatsApp Image 2026-12-06 at 16.02.03.jpeg" width="100%" alt="Close-up view of the motherboard and internal computer components"/>
 </p>
 
 **What I Learned**
