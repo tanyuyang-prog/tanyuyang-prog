@@ -114,15 +114,38 @@ Evidence
 </a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">🖥️ Computer Assembly
+<td width="50%" valign="top">
 
-Information
+### 🖥️ Computer Assembly
 
-[Add the computer components, assembly process, and what you learned.]
+<img src="images/computer-assembly-1.jpg" width="100%" alt="Inside view of the computer during assembly"/>
 
-Evidence / Preview
+**SECP1513 · Hands-on Technical Activity**
 
-<!-- Add your computer assembly photo here --><img src="images/computer-assembly.png" width="100%" alt="Computer assembly evidence - replace with your own image"/>"View Photos" (YOUR_ASSEMBLY_LINK)
+**Project Information**
+
+A practical computer assembly activity involving the inspection of computer hardware components and the internal structure of a desktop computer.
+
+**Activity Highlights**
+
+- Observed the internal components of a desktop PC
+- Identified the motherboard, CPU cooling fan, power supply, and internal cables
+- Explored the computer case and hardware layout
+- Participated in a group-based technical activity
+
+**Evidence & Photos**
+
+<p align="center">
+  <img src="images/computer-assembly-2.jpg" width="100%" alt="Group photo during the computer assembly activity"/>
+</p>
+
+<p align="center">
+  <img src="images/computer-assembly-3.jpg" width="100%" alt="Close-up view of the motherboard and internal computer components"/>
+</p>
+
+**What I Learned**
+
+This activity provided practical exposure to computer hardware and helped me better understand how the internal components of a desktop computer are arranged.
 
 </td>
 <td width="50%" valign="top">💡 Other Projects
