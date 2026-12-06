@@ -110,19 +110,45 @@ Evidence / Preview
 </tr>
 </table>---
 
-📈 GitHub Statistics
+## 📈 GitHub Statistics
 
-<div align="center"><a href="https://github.com/tanyuyang-prog">
-<img src="https://github-readme-stats.vercel.app/api?username=tanyuyang-prog&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&icon_color=00C9FF&text_color=FFFFFF" width="49%" alt="GitHub profile statistics"/>
-</a>
-<a href="https://github.com/tanyuyang-prog">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanyuyang-prog&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&text_color=FFFFFF" width="49%" alt="Most used programming languages"/>
-</a><br/><br/>
+<div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=tanyuyang-prog&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9FF&fire=00C9FF&currStreakLabel=00C9FF" width="90%" alt="GitHub contribution streak"/><br/><br/>
+### 📊 Profile Overview
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanyuyang-prog&bg_color=0D1117&color=00C9FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/></div>---
+<img
+  src="https://github-readme-stats.vercel.app/api?username=tanyuyang-prog&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00C9FF&amp;icon_color=00C9FF&amp;text_color=FFFFFF"
+  width="49%"
+  alt="GitHub profile statistics"
+/>
 
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanyuyang-prog&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00C9FF&amp;text_color=FFFFFF&amp;langs_count=6"
+  width="49%"
+  alt="Most used programming languages"
+/>
+
+<br/><br/>
+
+### 🔥 Contribution Streak
+
+<img
+  src="https://streak-stats.demolab.com/?user=tanyuyang-prog&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=00C9FF&amp;fire=00C9FF&amp;currStreakLabel=00C9FF"
+  width="90%"
+  alt="GitHub contribution streak"
+/>
+
+<br/><br/>
+
+### 📅 Contribution Activity
+
+<img
+  src="https://github-readme-activity-graph.vercel.app/graph?username=tanyuyang-prog&amp;bg_color=0D1117&amp;color=00C9FF&amp;line=2563EB&amp;point=FFFFFF&amp;area=true&amp;hide_border=true"
+  width="100%"
+  alt="GitHub contribution activity graph"
+/>
+
+</div>
 🏆 Achievements & Certifications
 
 Achievements and certifications will be added when I have verified information to share.
