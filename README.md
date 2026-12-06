@@ -86,15 +86,11 @@ https://github.com/tanyuyang-prog/tanyuyang-prog/blob/main/SECP_Group2_Poster.pd
 </td>
 <td width="50%" valign="top">🎥 NALI 2026 — AI Video
 
-<img src="images/nali-2026.png" width="100%" alt="NALI 2026 AI video project cover - replace with your own image"/>SECP1513 · Technology and Information System
-
 Assignment 1 — Artificial Intelligence (AI) Video on Visit to NALI 2026
 
 Group: SECP Group 2
 
 Duration: 26:05
-
-Platform: Google Drive
 
 Project Information
 
