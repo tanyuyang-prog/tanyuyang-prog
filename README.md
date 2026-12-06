@@ -79,7 +79,8 @@ My teammate and I designed the poster about the information we got and the refle
 
 Evidence / Preview
 
-"View Poster"
+View Poster
+
 https://github.com/tanyuyang-prog/tanyuyang-prog/blob/main/SECP_Group2_Poster.pdf
 
 </td>
