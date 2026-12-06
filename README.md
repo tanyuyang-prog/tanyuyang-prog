@@ -79,7 +79,7 @@ My teammate and I designed the poster about the information we got and the refle
 
 Evidence / Preview
 
-
+https://github.com/tanyuyang-prog/tanyuyang-prog/blob/main/SECP_Group2_Poster.pdf
 <!-- Add your poster image here --><img src="images/poster-design.png" width="100%" alt="Poster design evidence - replace with your own image"/>"View Poster" (YOUR_POSTER_LINK)
 
 </td>
