@@ -118,7 +118,7 @@ Evidence
 
 ### 🖥️ Computer Assembly
 
-<img src="images/computer-assembly-1.jpg" width="100%" alt="Inside view of the computer during assembly"/>
+<img src="WhatsApp Image 2026-12-06 at 16.02.02.jpeg" width="100%" alt="Inside view of the computer during assembly"/>
 
 **SECP1513 · Hands-on Technical Activity**
 
