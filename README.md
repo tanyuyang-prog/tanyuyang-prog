@@ -84,17 +84,38 @@ View Poster
 https://github.com/tanyuyang-prog/tanyuyang-prog/blob/main/SECP_Group2_Poster.pdf
 
 </td>
-<td width="50%" valign="top">🎤 NALI Interview
+<td width="50%" valign="top">🎥 NALI 2026 — AI Video
 
-Information
+<img src="images/nali-2026.png" width="100%" alt="NALI 2026 AI video project cover - replace with your own image"/>SECP1513 · Technology and Information System
 
-[Add the interview topic, purpose, event details, and your role.]
+Assignment 1 — Artificial Intelligence (AI) Video on Visit to NALI 2026
 
-Evidence / Preview
+Group: SECP Group 2
 
-<!-- Add your interview photo or evidence image here --><img src="images/nali-interview.png" width="100%" alt="NALI interview evidence - replace with your own image"/>"View Evidence" (YOUR_NALI_LINK)
+Duration: 26:05
 
-</td>
+Platform: Google Drive
+
+Project Information
+
+A group video assignment about the visit to NALI 2026, featuring interviews with researchers and presentations of AI-related projects.
+
+My Contribution
+
+Participated in the group assignment and shared a reflection about the NALI 2026 visit.
+
+Video Contents
+
+- Introduction to NALI 2026
+- Interviews with AI project representatives
+- Group members' reflections
+- Conclusion and closing
+
+Evidence
+
+<a href="https://drive.google.com/file/d/1lFv1UuUVmHBCDecFZUDT-r8I7_K27hYz/view">
+  <img src="https://img.shields.io/badge/Watch-Project_Video-0EA5E9?style=for-the-badge&logo=google-drive&logoColor=white" alt="Watch NALI 2026 project video"/>
+</a></td>
 </tr>
 <tr>
 <td width="50%" valign="top">🖥️ Computer Assembly
