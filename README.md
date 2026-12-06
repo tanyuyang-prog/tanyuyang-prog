@@ -1,6 +1,6 @@
 
 My personal portfolio website.
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:123B66,100:00C9FF&text=TAN%20YU%20YANG&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20INTERNET%20%26%20CYBERSECURITY&descSize=14&descAlignY=58&animation=fadeIn" alt="Tan Yu Yang profile banner"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C9FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Tan+Yu+Yang;Computer+Science+Student;Exploring+Cybersecurity;Learning+C+and+C%2B%2B;Curiosity+%7C+Code+%7C+Technology" alt="Animated introduction"/><br/><a href="https://github.com/tanyuyang-prog">
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B66,100:00C9FF&height=200&section=header&text=TAN%20YU%20YANG&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20INTERNET%20%26%20CYBERSECURITY&descSize=14&descAlignY=58" alt="Tan Yu Yang - Computer Science and Cybersecurity banner"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C9FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Tan+Yu+Yang;Computer+Science+Student;Exploring+Cybersecurity;Learning+C+and+C%2B%2B;Curiosity+%7C+Code+%7C+Technology" alt="Animated introduction"/><br/><a href="https://github.com/tanyuyang-prog">
   <img src="https://img.shields.io/badge/GitHub-tanyuyang--prog-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 <a href="mailto:tanyuyang@graduate.utm.my">
@@ -9,9 +9,9 @@ My personal portfolio website.
 
 <img src="https://komarev.com/ghpvc/?username=tanyuyang-prog&style=for-the-badge&color=00C9FF&label=PROFILE+VIEWS" alt="Profile views"/></div>---
 
-<div align="center">👨‍💻 About Me
+👨‍💻 About Me
 
-<img src="https://img.shields.io/badge/UTM-Universiti%20Teknologi%20Malaysia-00529B?style=for-the-badge" alt="Universiti Teknologi Malaysia"/></div>I'm Tan Yu Yang, a degree student at Universiti Teknologi Malaysia (UTM), studying Computer Science with a focus on Internet and Cybersecurity.
+I'm Tan Yu Yang, a degree student at Universiti Teknologi Malaysia (UTM), studying Computer Science with a focus on Internet and Cybersecurity.
 
 I'm interested in understanding how technology works, strengthening my programming foundations, and exploring cybersecurity.
 
@@ -58,170 +58,75 @@ Computer Assembly
 
 ---
 
-🚀 Projects & Academic Portfolio
+🚀 Projects & Academic Activities
 
-<div align="center"><img src="https://img.shields.io/badge/PROJECTS-My%20Learning%20Journey-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Project portfolio"/></div>This section is designed for my own projects and academic work. I'll add project descriptions, technologies, screenshots, and repository links as I develop my portfolio.
-
-<!--
-PROJECT CARD TEMPLATE:
-Copy one complete project card below and replace the placeholders.
-For screenshots, upload your image to your repository and use its relative path:
-![Project screenshot](images/project-name.png)
---><table>
+<table>
 <tr>
-<td width="50%" valign="top">📌 Project 01 — [Project Name]
+<td width="50%" valign="top">🎨 Poster Design
 
-<img src="https://img.shields.io/badge/PROJECT-01-0EA5E9?style=flat-square" alt="Project 01"/>Overview
+Information
 
-[Write a short introduction about your project and the problem it solves.]
+[Add the poster topic, event name, purpose, and design tools used.]
 
-My contribution
+Evidence / Preview
 
-[Describe what you designed, developed, or contributed.]
-
-Technologies
-
-"[Technology 1]" "[Technology 2]"
-
-Links
-
-"Source Code" (YOUR_REPOSITORY_URL) · "Demo" (YOUR_DEMO_URL)
+<!-- Add your poster image here --><img src="images/poster-design.png" width="100%" alt="Poster design evidence - replace with your own image"/>"View Poster" (YOUR_POSTER_LINK)
 
 </td>
-<td width="50%" valign="top">📌 Project 02 — [Project Name]
+<td width="50%" valign="top">🎤 NALI Interview
 
-<img src="https://img.shields.io/badge/PROJECT-02-0EA5E9?style=flat-square" alt="Project 02"/>Overview
+Information
 
-[Write a short introduction about your project and the problem it solves.]
+[Add the interview topic, purpose, event details, and your role.]
 
-My contribution
+Evidence / Preview
 
-[Describe what you designed, developed, or contributed.]
-
-Technologies
-
-"[Technology 1]" "[Technology 2]"
-
-Links
-
-"Source Code" (YOUR_REPOSITORY_URL) · "Demo" (YOUR_DEMO_URL)
+<!-- Add your interview photo or evidence image here --><img src="images/nali-interview.png" width="100%" alt="NALI interview evidence - replace with your own image"/>"View Evidence" (YOUR_NALI_LINK)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">📌 Project 03 — [Project Name]
+<td width="50%" valign="top">🖥️ Computer Assembly
 
-<img src="https://img.shields.io/badge/PROJECT-03-0EA5E9?style=flat-square" alt="Project 03"/>Overview
+Information
 
-[Describe the purpose and main features of this project.]
+[Add the computer components, assembly process, and what you learned.]
 
-My contribution
+Evidence / Preview
 
-[Describe your role and what you learned.]
-
-Technologies
-
-"[Technology 1]" "[Technology 2]"
-
-Links
-
-"Source Code" (YOUR_REPOSITORY_URL) · "Demo" (YOUR_DEMO_URL)
+<!-- Add your computer assembly photo here --><img src="images/computer-assembly.png" width="100%" alt="Computer assembly evidence - replace with your own image"/>"View Photos" (YOUR_ASSEMBLY_LINK)
 
 </td>
-<td width="50%" valign="top">📌 Project 04 — [Project Name]
+<td width="50%" valign="top">💡 Other Projects
 
-<img src="https://img.shields.io/badge/PROJECT-04-0EA5E9?style=flat-square" alt="Project 04"/>Overview
+Information
 
-[Describe the purpose and main features of this project.]
+[Add another project name, its purpose, your contribution, and technologies used.]
 
-My contribution
+Evidence / Preview
 
-[Describe your role and what you learned.]
-
-Technologies
-
-"[Technology 1]" "[Technology 2]"
-
-Links
-
-"Source Code" (YOUR_REPOSITORY_URL) · "Demo" (YOUR_DEMO_URL)
+<!-- Add a screenshot or project image here --><img src="images/other-project.png" width="100%" alt="Project evidence - replace with your own image"/>"View Project" (YOUR_PROJECT_LINK)
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">📌 Project 05 — [Project Name]
-
-<img src="https://img.shields.io/badge/PROJECT-05-0EA5E9?style=flat-square" alt="Project 05"/>Overview
-
-[Describe the project and its purpose.]
-
-My contribution
-
-[Describe your contribution.]
-
-Technologies
-
-"[Technology 1]" "[Technology 2]"
-
-Links
-
-"Source Code" (YOUR_REPOSITORY_URL) · "Demo" (YOUR_DEMO_URL)
-
-</td>
-<td width="50%" valign="top">📌 Project 06 — [Project Name]
-
-<img src="https://img.shields.io/badge/PROJECT-06-0EA5E9?style=flat-square" alt="Project 06"/>Overview
-
-[Describe the project and its purpose.]
-
-My contribution
-
-[Describe your contribution.]
-
-Technologies
-
-"[Technology 1]" "[Technology 2]"
-
-Links
-
-"Source Code" (YOUR_REPOSITORY_URL) · "Demo" (YOUR_DEMO_URL)
-
-</td>
-</tr>
-</table>🎓 Academic & Technical Activities
-
-<details>
-<summary><b>🎨 Poster Design</b></summary>Academic or activity-related poster design.
-
-Details: [Add the event, topic, design tools, and your contribution.]
-
-</details><details>
-<summary><b>🎤 NALI Interview</b></summary>Participation in a NALI interview activity.
-
-Details: [Add the interview topic, purpose, and your role.]
-
-</details><details>
-<summary><b>🖥️ Computer Assembly</b></summary>Hands-on computer assembly activity.
-
-Details: [Add the hardware components, assembly process, and what you learned.]
-
-</details>---
+</table>---
 
 📈 GitHub Statistics
 
 <div align="center"><a href="https://github.com/tanyuyang-prog">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tanyuyang-prog&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&icon_color=00C9FF&text_color=FFFFFF" alt="GitHub statistics"/>
-</a><a href="https://github.com/tanyuyang-prog">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanyuyang-prog&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&text_color=FFFFFF" alt="Most used programming languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=tanyuyang-prog&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&icon_color=00C9FF&text_color=FFFFFF" width="49%" alt="GitHub profile statistics"/>
+</a>
+<a href="https://github.com/tanyuyang-prog">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanyuyang-prog&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&text_color=FFFFFF" width="49%" alt="Most used programming languages"/>
 </a><br/><br/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=tanyuyang-prog&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9FF&fire=00C9FF&currStreakLabel=00C9FF" alt="GitHub contribution streak"/><br/><br/>
+<img src="https://streak-stats.demolab.com/?user=tanyuyang-prog&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9FF&fire=00C9FF&currStreakLabel=00C9FF" width="90%" alt="GitHub contribution streak"/><br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tanyuyang-prog&bg_color=0D1117&color=00C9FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph"/></div>---
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanyuyang-prog&bg_color=0D1117&color=00C9FF&line=2563EB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph"/></div>---
 
 🏆 Achievements & Certifications
 
-<div align="center"><img src="https://img.shields.io/badge/ACHIEVEMENTS-Coming%20Soon-64748B?style=for-the-badge&logo=github&logoColor=white" alt="Achievements"/></div>Achievements and certifications will be added when I have verified information to share.
+Achievements and certifications will be added when I have verified information to share.
 
 ---
 
@@ -237,4 +142,4 @@ Details: [Add the hardware components, assembly process, and what you learned.]
 
 <em>Learning today. Building tomorrow.</em>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00C9FF,50:123B66,100:0B1020" alt="Decorative footer wave"/></div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:123B66,100:0B1020&height=120&section=footer" alt="Decorative footer wave"/></div>
