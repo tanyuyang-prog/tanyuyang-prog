@@ -67,7 +67,6 @@ Development Tools
 
 Information
 
-[Add the poster topic, event name, purpose, and design tools used.]
 From Developer to CEO: The Perfect Blend of Technology and Business
 
 Dr Hafis shared his journey from engineer and lecturer to CEO of AR
@@ -77,6 +76,7 @@ work, and stay affordable to run. ICT professionals create the most
 value when they combine.
 
 My teammate and I designed the poster about the information we got and the reflection of us for this industry talk. We used CANVA to designed our poster.
+
 Evidence / Preview
 
 
