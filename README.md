@@ -136,7 +136,7 @@ A practical computer assembly activity involving the inspection of computer hard
 **Evidence & Photos**
 
 <p align="center">
-  <img src="images/computer-assembly-2.jpg" width="100%" alt="Group photo during the computer assembly activity"/>
+  <img src="WhatsApp Image 2026-12-06 at 16.02.02 (1).jpeg" width="100%" alt="Group photo during the computer assembly activity"/>
 </p>
 
 <p align="center">
