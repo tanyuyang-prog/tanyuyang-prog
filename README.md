@@ -1,9 +1,5 @@
 My personal portfolio website.
-<div align="center"><img
-  width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,50:123B66,100:00C9FF&amp;height=200&amp;section=header&amp;text=TAN%20YU%20YANG&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=COMPUTER%20SCIENCE%20%7C%20INTERNET%20%26%20CYBERSECURITY&amp;descSize=14&amp;descAlignY=58"
-  alt="Tan Yu Yang - Computer Science and Cybersecurity banner"
-/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C9FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Tan+Yu+Yang;Computer+Science+Student;Exploring+Cybersecurity;Learning+C+and+C%2B%2B;Curiosity+%7C+Code+%7C+Technology" alt="Animated introduction"/><br/><a href="https://github.com/tanyuyang-prog">
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00C9FF&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Tan+Yu+Yang;Computer+Science+Student;Exploring+Cybersecurity;Learning+C+and+C%2B%2B;Curiosity+%7C+Code+%7C+Technology" alt="Animated introduction"/><br/><a href="https://github.com/tanyuyang-prog">
   <img src="https://img.shields.io/badge/GitHub-tanyuyang--prog-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
 </a>
 <a href="mailto:tanyuyang@graduate.utm.my">
