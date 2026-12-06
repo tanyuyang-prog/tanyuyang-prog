@@ -68,8 +68,17 @@ Development Tools
 Information
 
 [Add the poster topic, event name, purpose, and design tools used.]
+From Developer to CEO: The Perfect Blend of Technology and Business
 
+Dr Hafis shared his journey from engineer and lecturer to CEO of AR
+Mechatronics PLT, a UTM spin-off. Using MyREDS as a case study, he
+showed that a good system must solve a real problem, fit how people
+work, and stay affordable to run. ICT professionals create the most
+value when they combine.
+
+My teammate and I designed the poster about the information we got and the reflection of us for this industry talk. We used CANVA to designed our poster.
 Evidence / Preview
+
 
 <!-- Add your poster image here --><img src="images/poster-design.png" width="100%" alt="Poster design evidence - replace with your own image"/>"View Poster" (YOUR_POSTER_LINK)
 
