@@ -85,7 +85,7 @@ View Poster
 https://github.com/tanyuyang-prog/tanyuyang-prog/blob/main/SECP_Group2_Poster.pdf
 
 </td>
-<td width="50%" valign="top">🎥 NALI 2026 — AI Avatar Video
+<td width="50%" valign="top">###🎥 NALI 2026 — AI Avatar Video
 
 Assignment 1 — Artificial Intelligence (AI) Video on Visit to NALI 2026
 
