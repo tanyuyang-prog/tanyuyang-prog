@@ -78,6 +78,7 @@ value when they combine.
 My teammate and I designed the poster about the information we got and the reflection of us for this industry talk. We used CANVA to designed our poster.
 
 Evidence / Preview
+<img src="posterpreview.png" width="100%" >
 
 View Poster
 
