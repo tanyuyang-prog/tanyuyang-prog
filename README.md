@@ -108,6 +108,11 @@ Video Contents
 - Group members' reflections
 - Conclusion and closing
 
+My reflection
+
+This talk showed me that ICT is not just about the programming, it combines the business thinking, problem-solving mindset and professional knowledge. As programmers, we should develop and build a thinking modal that includes all of them to apply programming skill in other industries.
+reflection
+
 Evidence
 
 <a href="https://drive.google.com/file/d/1lFv1UuUVmHBCDecFZUDT-r8I7_K27hYz/view">
