@@ -147,6 +147,52 @@ A practical computer assembly activity involving the inspection of computer hard
 
 This activity provided practical exposure to computer hardware and helped me better understand how the internal components of a desktop computer are arranged.
 
+<td width="50%" valign="top">
+
+### 📰 Future Career for CS/IT Graduates
+
+<img src="images/industry-talk-newsletter.png" width="100%" alt="Industry Talk 4.0 newsletter preview"/>
+
+**SECP1513 · Technology and Information System**
+
+**Assignment 4 — Newsletter on Industry Talk**
+
+**Event:** TIS Webinar – Industry Talk 4.0
+
+**Speaker:** Ts. Nor Faiz bin Muhammad Nor
+
+**Position:** CEO, Bintara Solutions Sdn. Bhd.
+
+**Date:** 9 December 2026
+
+**Platform:** Cisco Webex
+
+**Project Information**
+
+A two-page newsletter assignment based on Industry Talk 4.0, focusing on future career opportunities for Computer Science and Information Technology graduates.
+
+**Newsletter Contents**
+
+- Summary of the industry talk
+- Technologies and issues discussed
+- Personal reflection and insights
+- The role of innovation in improving human life
+- Future career perspectives for CS/IT graduates
+
+**Skills & Learning Outcomes**
+
+- Information gathering and summarization
+- Newsletter design and visual presentation
+- Technical communication
+- Critical thinking and reflection
+
+**Evidence & Documentation**
+
+<a href="documents/industry-talk-newsletter.pdf">
+  <img src="https://img.shields.io/badge/View-Full_Newsletter-0EA5E9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View newsletter PDF"/>
+</a>
+
+</td>
 </td>
 <td width="50%" valign="top">💡 Other Projects
 
