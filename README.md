@@ -183,10 +183,7 @@ A two-page newsletter assignment based on Industry Talk 4.0, focusing on future 
 
 **Skills & Learning Outcomes**
 
-- Information gathering and summarization
-- Newsletter design and visual presentation
-- Technical communication
-- Critical thinking and reflection
+From this project, my teammates and I learnt about information gathering and summarization, newsletter design and visual presentation, technical communication and critical thinking and reflection. We know that our future learning not just about the programming skill. As AI is nearly can write routine code, we should focus on what AI cannot do alone, such as deciding what is worth building, checking whether the output is correct, and explaining the trade-offs to real people.
 
 **Evidence & Documentation**
 
