@@ -188,7 +188,7 @@ A two-page newsletter assignment based on Industry Talk 4.0, focusing on future 
 
 **Evidence & Documentation**
 
-<a href="[documents/industry-talk-newsletter.pdf](https://github.com/tanyuyang-prog/tanyuyang-prog/blob/main/SECP1513_Sec01_Group2_Assignment4_Newsletter%20(1).pdf)">
+<a href="SECP1513_Sec01_Group2_Assignment4_Newsletter (1).pdf">
   <img src="https://img.shields.io/badge/View-Full_Newsletter-0EA5E9?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View newsletter PDF"/>
 </a>
 
