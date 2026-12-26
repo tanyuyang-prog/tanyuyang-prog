@@ -151,7 +151,8 @@ This activity provided practical exposure to computer hardware and helped me bet
 
 ### 📰 Future Career for CS/IT Graduates
 
-<img src="images/industry-talk-newsletter.png" width="100%" alt="Industry Talk 4.0 newsletter preview"/>
+<img src="newspaperpreview.png" width="100%" alt="Industry Talk 4.0 newsletter preview"/>
+<img src="newspaperpreview2.png" width="100%" >
 
 **SECP1513 · Technology and Information System**
 
