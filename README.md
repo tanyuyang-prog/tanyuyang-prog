@@ -155,8 +155,7 @@ This activity provided practical exposure to computer hardware and helped me bet
 
 <td width="50%" valign="top">
 
-### 📰 Future Career for CS/IT Graduates
-
+### 📰 Newspaper Design
 <img src="newspaperpreview.png" width="100%" alt="Industry Talk 4.0 newsletter preview"/>
 <img src="newspaperpreview2.png" width="100%" >
 
