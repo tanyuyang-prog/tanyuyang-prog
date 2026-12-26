@@ -77,6 +77,10 @@ value when they combine.
 
 My teammate and I designed the poster about the information we got and the reflection of us for this industry talk. We used CANVA to designed our poster.
 
+My reflection
+
+This project showed me that ICT is not just about the programming, it combines the business thinking, problem-solving mindset and professional knowledge. As programmers, we should develop and build a thinking modal that includes all of them to apply programming skill in other industries.
+
 Evidence / Preview
 <img src="posterpreview.png" width="100%" >
 
@@ -108,9 +112,7 @@ Video Contents
 - Group members' reflections
 - Conclusion and closing
 
-My reflection
 
-This project showed me that ICT is not just about the programming, it combines the business thinking, problem-solving mindset and professional knowledge. As programmers, we should develop and build a thinking modal that includes all of them to apply programming skill in other industries.
 
 
 Evidence
