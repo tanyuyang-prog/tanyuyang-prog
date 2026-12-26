@@ -194,6 +194,7 @@ A two-page newsletter assignment based on Industry Talk 4.0, focusing on future 
 
 </td>
 </td>
+
 <td width="50%" valign="top">💡 Other Projects
 
 Information
